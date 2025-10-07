@@ -39,6 +39,14 @@ No prior game development experience required — just a basic understanding of 
 
 ## ⚙️ Getting Started
 
+### 🧰 Requirements
+
+Python 3.8+
+
+Pygame 2.5+
+
+Any OS (Windows, macOS, Linux)
+
 ### 1. Clone the repository
 
 ```bash
