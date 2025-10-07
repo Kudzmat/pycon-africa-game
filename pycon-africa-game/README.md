@@ -20,42 +20,6 @@ No prior game development experience required — just a basic understanding of 
 
 ---
 
-## 🗂️ Repository Structure
-
-Here’s how the repository is organized:
-
-pycon-africa-game/
-│
-├── basics_py/
-│ ├── basic_tutorial_assets/
-│ │ ├── player.png
-│ │ ├── coin.png
-│ │ ├── background.png
-│ │ ├── sound_effects/
-│ │ │ └── (music, sound fx, etc.)
-│ │ └── fonts/
-│ │ └── (tutorial fonts)
-│ │
-│ └── basic_tutorial.py # The intro lesson code
-│
-├── feed_the_dragon/
-│ ├── assets/
-│ │ ├── dragon.png
-│ │ ├── coin.png
-│ │ ├── fireball.png
-│ │ ├── sounds/
-│ │ │ ├── background_music.wav
-│ │ │ ├── coin_collect.wav
-│ │ │ └── miss.wav
-│ │ └── fonts/
-│ │ └── arcade_font.ttf
-│ │
-│ └── feed_the_dragon.py # The complete final game
-│
-└── README.md # You are here
-
----
-
 ### 🪄 Folder Overview
 
 - **`basics_py/`** – The first section of the workshop.  
